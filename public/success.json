@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "image_url": "https://i.ibb.co.com/TX8zQkj/lawyer.png",
+    "count": 199,
+    "title": "Total Lawyer"
+  },
+  {
+    "id": 2,
+    "image_url": "https://i.ibb.co.com/8DJdhmRd/reviews.png",
+    "count": 467,
+    "title": "Total Reviews"
+  },
+  {
+    "id": 3,
+    "image_url": "https://i.ibb.co.com/Sw5zjmSS/icons8-judge-hammer-96-1.png",
+    "count": 1900,
+    "title": "Cases Initiated"
+  },
+  {
+    "id": 4,
+    "image_url": "https://i.ibb.co.com/gkf4MNB/fi-3160069.png",
+    "count": 300,
+    "title": "Total Stuffs"
+  }
+]

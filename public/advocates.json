@@ -1,0 +1,112 @@
+[
+  {
+    "index": 1,
+    "name": "Advocate Rahman Khan",
+    "image": "https://i.ibb.co.com/GvNb7jTg/men-1.jpg",
+    "expertise": "Criminal Law",
+    "experiance": "12",
+    "license__no": "BC-4892-CR",
+    "availabilityDays": ["Monday", "Wednesday", "Friday"],
+    "consultationFee": "2000"
+  },
+  {
+    "index": 2,
+    "name": "Advocate Tasnim Ahmed",
+    "image": "https://i.ibb.co.com/39WmGYQM/women-1.jpg",
+    "expertise": "Family & Divorce Law",
+    "experiance": "8",
+    "license__no": "BC-7321-FM",
+    "availabilityDays": ["Sunday", "Tuesday", "Thursday"],
+    "consultationFee": "1500"
+  },
+  {
+    "index": 3,
+    "name": "Advocate Asif Chowdhury",
+    "image": "https://i.ibb.co.com/07wTPV5/men-2.jpg",
+    "expertise": "Corporate & Corporate Finance",
+    "experiance": "15",
+    "license__no": "BC-1024-CO",
+    "availabilityDays": ["Monday", "Tuesday", "Wednesday"],
+    "consultationFee": "3500"
+  },
+  {
+    "index": 4,
+    "name": "Advocate Nusrat Jahan",
+    "image": "https://i.ibb.co.com/NvTf8vq/women-2.jpg",
+    "expertise": "Property & Real Estate",
+    "experiance": "6",
+    "license__no": "BC-9054-PR",
+    "availabilityDays": ["Saturday", "Monday", "Wednesday"],
+    "consultationFee": "1200"
+  },
+  {
+    "index": 5,
+    "name": "Advocate Zayan Siddique",
+    "image": "https://i.ibb.co.com/3JzdKLy/men-5.jpg",
+    "expertise": "Cyber & IT Law",
+    "experiance": "5",
+    "license__no": "BC-6112-CY",
+    "availabilityDays": ["Sunday", "Wednesday", "Thursday"],
+    "consultationFee": "1800"
+  },
+  {
+    "index": 6,
+    "name": "Advocate Farhana Yasmin",
+    "image": "https://i.ibb.co.com/nNW8jL98/women-3.jpg",
+    "expertise": "Tax & Customs",
+    "experiance": "10",
+    "license__no": "BC-3481-TX",
+    "availabilityDays": ["Monday", "Tuesday", "Thursday"],
+    "consultationFee": "2500"
+  },
+  {
+    "index": 7,
+    "name": "Advocate Imtiaz Ahmed",
+    "image": "https://i.ibb.co.com/k6vw3rj4/men-4.jpg",
+    "expertise": "Banking & Finance",
+    "experiance": "14",
+    "license__no": "BC-2947-BK",
+    "availabilityDays": ["Saturday", "Sunday", "Tuesday"],
+    "consultationFee": "3000"
+  },
+  {
+    "index": 8,
+    "name": "Advocate Sadia Islam",
+    "image": "https://i.ibb.co.com/QFnzyNs7/women-4.jpg",
+    "expertise": "Labor & Employment",
+    "experiance": "7",
+    "license__no": "BC-8302-LB",
+    "availabilityDays": ["Tuesday", "Wednesday", "Friday"],
+    "consultationFee": "1500"
+  },
+  {
+    "index": 9,
+    "name": "Advocate Mahmudul Hasan",
+    "image": "https://i.ibb.co.com/2GXzQRZ/men-3.jpg",
+    "expertise": "Civil Litigation",
+    "experiance": "11",
+    "license__no": "BC-5563-CV",
+    "availabilityDays": ["Sunday", "Monday", "Wednesday"],
+    "consultationFee": "2000"
+  },
+  {
+    "index": 10,
+    "name": "Advocate Meherun Nesa",
+    "image": "https://i.ibb.co.com/C5rdqZ7V/women-5.jpg",
+    "expertise": "Human Rights Law",
+    "experiance": "9",
+    "license__no": "BC-4190-HR",
+    "availabilityDays": ["Monday", "Wednesday", "Friday"],
+    "consultationFee": "1600"
+  },
+  {
+    "index": 11,
+    "name": "Advocate Tareq Rahman",
+    "image": "https://i.ibb.co.com/rRGZxbYJ/men-6.jpg",
+    "expertise": "Intellectual Property",
+    "experiance": "4",
+    "license__no": "BC-7729-IP",
+    "availabilityDays": ["Saturday", "Tuesday", "Thursday"],
+    "consultationFee": "1300"
+  }
+]
